@@ -1,0 +1,19 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.obsidian/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+.venv/
+.mypy_cache/
+.ruff_cache/
+
+# Local settings and secrets
+.env
+.claude/settings.local.json
+CLAUDE.local.md
